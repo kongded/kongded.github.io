@@ -620,9 +620,21 @@ footer nav a{color:var(--ink);border:2px solid var(--ink);border-radius:999px;pa
   </article>
   </main>
   <footer>
-    <p class="disc">หน้านี้มีลิงก์ Affiliate · เราอาจได้ค่าคอมมิชชันเมื่อสั่งซื้อผ่านลิงก์ (ราคาของผู้ซื้อเท่าเดิม)<br>ราคาและโปรโมชันเปลี่ยนได้ตลอด ดูราคาจริงในแอป Shopee ก่อนสั่งซื้อ</p>
+    <p class="disc">หน้านี้มีลิงก์ Affiliate · เราอาจได้ค่าคอมมิชชันเมื่อสั่งซื้อผ่านลิงก์ (ราคาของผู้ซื้อเท่าเดิม)<br>ราคาและโปรโมชันเปลี่ยนได้ตลอด ดูราคาจริงในแอป Shopee ก่อนสั่งซื้อ<br>หน้านี้นับยอดเข้าชมและยอดกดลิงก์แบบรวม ไม่ใช้คุกกี้</p>
     <nav><a href="https://www.facebook.com/profile.php?id=61596223366801" rel="noopener" target="_blank">Facebook</a><a href="https://www.youtube.com/channel/UCAqWR0_eQBI4zToBHPx0Hew" rel="noopener" target="_blank">YouTube</a><a href="https://www.tiktok.com/@kongded.th" rel="noopener" target="_blank">TikTok</a></nav>
   </footer>
 </div>
+<script>(function(){try{
+var L=localStorage,S=sessionStorage,q=location.search;
+if(/[?&]me=1/.test(q))L.setItem('nocount','1');
+if(location.hostname!=='kongded.github.io'||navigator.webdriver||L.getItem('nocount'))return;
+var hit=function(k){try{fetch('https://abacus.jasoncameron.dev/hit/kongded-github-io/'+k,{mode:'no-cors',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer'}).catch(function(){})}catch(e){}};
+var day=new Date(Date.now()+252e5).toISOString().slice(0,10);
+if(!S.getItem('seen')){S.setItem('seen','1');
+var r=document.referrer+' '+navigator.userAgent,src=/youtu/i.test(r)?'youtube':/instagram/i.test(r)?'instagram':/tiktok|musical_ly|bytedance/i.test(r)?'tiktok':/facebook|FBAN|FBAV/i.test(r)?'facebook':'other';
+hit('view-'+day);hit('src-'+src);}
+document.querySelectorAll('a[rel~=sponsored]').forEach(function(a){a.addEventListener('click',function(){
+var b=a.closest('[id^=p]');hit('click-'+day);if(b)hit('item-'+b.id.slice(1));});});
+}catch(e){}})();</script>
 </body>
 </html>
